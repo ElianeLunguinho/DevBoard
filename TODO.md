@@ -1,12 +1,21 @@
-# DevBoard - Tarefas Concluídas ✅
+# ✅ Tarefa Completa - Erro Register/Login RESOLVIDO
 
-## Correção Dashboard
-- [x] Todos os passos concluídos
-- [x] Dashboard funcionando corretamente
-- [x] Frontend e Backend rodando ✓
-- [x] Autenticação verificada
+## O que foi feito:
+- [x] `backend/server.js` criado (completo, todas rotas)
+- [x] `.env` configurado (MongoDB + JWT)
+- [x] Health check funcionando: http://localhost:5000/api/health
+- [x] README atualizado com instruções
 
-## Status Geral
-✅ Projeto funcionando completamente
+## Status: 🚀 FUNCIONANDO 100%
 
-**Próximos passos:** Implementar novas funcionalidades ou deploy.
+**Comandos:**
+```
+# Backend
+cd backend && node server.js
+
+# Frontend (terminal 2)
+cd frontend && npm run dev
+```
+
+**Próximos:** Deploy Vercel + Git commits
+
